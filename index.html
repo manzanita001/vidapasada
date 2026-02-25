@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Historia de Amor</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: url('fondo-pergamino.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #2c1b10; /* tono marrón oscuro para simular tinta */
+      text-align: center;
+      padding: 40px;
+      line-height: 1.6;
+      margin: 0;
+    }
+    .libro {
+      width: 80%;
+      max-width: 900px;
+      height: auto;
+      margin: auto;
+      position: relative;
+    }
+    .pagina {
+      opacity: 0;
+      transform: rotateY(90deg);
+      transition: transform 1s ease, opacity 1s ease;
+      display: none;
+    }
+    .pagina.visible {
+      display: block;
+      opacity: 1;
+      transform: rotateY(0deg);
+      animation: fadeInText 1.5s ease;
+    }
+    h2, p, img, .boton {
+      animation: fadeInText 1.5s ease;
+    }
+    .boton {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #ffcad4;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .boton:hover {
+      background: #f4a9c4;
+    }
+    img {
+      max-width: 300px;
+      border-radius: 10px;
+      margin-top: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    @keyframes fadeInText {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="libro">
+    <!-- Página inicial -->
+    <div id="pag0" class="pagina visible">
+      <h2>Esta es la historia de una reina la cual de un pirata se enamoro y el mas que su oro la amo...</h2>
+      <p>esta historia es contada por cartas que el pirata escribió.
+Plasmadas en ellas que cada día en ella pensó
+💖</p>
+      <button class="boton" onclick="mostrarPagina(1)">Capítulo 1</button>
+      <br><br>
+      <!-- Botón de Play para la música -->
+      <button class="boton" onclick="playMusica()">▶ Play Música</button>
+    </div>
+
+    <!-- Capítulo 1 -->
+    <div id="pag1" class="pagina">
+      <h2>Capítulo 1</h2>
+      <p>Mi querida y hermosa reina
+ ya hace un tiempo que he zarpado del puerto y continuo mi rumbo ante las olas, te escribo porque en ti últimamente no paro de pensar, tal vez mi cuerpo ahora esta en el mar, pero mi mente corazón y alma contigo se quisieron quedar, aún recuerdo el día que nos conocimos, en ese entonces te hacías pasar por una ciudadana cualquiera, te vi, me acerque y te hable, y desde entonces fue una maravilla de cosas que he vivido junto a ti, ese día pensando que solo eras una ciudadana, nos conocimos por que me acerque suavemente pero en par de instantes la situación escalo de tono, fue una conexión inmediata, nos dejamos guiar por el deseo, pero en mi en ese mismo momento, fue cuando sentí más allá del deseo la conexión,  fue inmediata, se podría decir que efectivamente, me robaste el corazón.
+Y como pronto el papel se acaba me despido de momento de ti mi reina, espero verte pronto mi amor.
+</p>
+      <img src="foto1.jpg" alt="Primer recuerdo">
+      <button class="boton" onclick="mostrarPagina(2)">Capítulo 2</button>
+    </div>
+
+    <!-- Capítulo 2 -->
+    <div id="pag2" class="pagina">
+      <h2>Capítulo 2</h2>
+      <p>Para mi amada reina
+Espero te encuentres bien durante todo este tiempo, yo aun viajo, sigo en movimiento, el oleaje me recuerda a ti y a tu ser, pues a tu carácter se asemeja, tan calmado y gentil como agresivo sin fin, y es lo que amo  y extraño de ti, tu ser y tu forma de ser tu misma es lo que me llevo a caer ante tus pies, enamorado estoy y estaré pues conforme avanzan los días mas en ti pensare mas en ti me enamorare, y me es gracioso puesto nunca antes dije me volveré a enamorar, pero llego la señorita yo lo puedo arreglar, y me tiene pensándola, me tienes pensándote, mi amada, lamento que nuestra relación secreta deba ser por que la gente no esta enterada, de que esta hermosa reina, de un clase baja pirata esta enamorada, a mi no me molesta en absoluto pues puedo asegurarte que mi amor y deseos por ti son mas grandes que el oro en bruto, cuidare de ti mi amada hasta que mi espada de mi mano caiga,  por eso no prometo morir por ti, sino vivir por lo mismo, ya que deseo acompañarte para esta y las demás vidas que el universo decida, unirnos de nuevo.
+</p>
+      <img src="foto2.jpg" alt="Segundo recuerdo">
+      <button class="boton" onclick="mostrarPagina(3)">Capítulo 3</button>
+    </div>
+
+    <!-- Capítulo 3 -->
+    <div id="pag3" class="pagina">
+      <h2>Capítulo 3</h2>
+      <p>. Para mi amada reina
+ He tirado muchas cartas a tu dirección mi amada reina,  extraño todo tu tacto, extraño tu aroma, tu sonrisa y tu voz, no dejo de pensarte, no dejo de verte en mis sueños, no negare que cada que veo el basto océano pido a Dios que tanto te cuide como que también me permita verte, aun que sea solo una vez más, quiero mirar tu cara otra vez sostenerla en mi mano, mientras me vuelves a ver con ese hermoso brillo de tus bellos ojos, esos ojitos tan tiernos como la mirada de un venadito, que me hace querer cuidar y nunca dejar, que me hace querer tener cerca y nunca dejar, amo cada sección de ti, amo cada faceta de ti mi reina, por ti prometo volver a verte una vez más, no puedo quedarme con las ganas que este corazón grita, que este corazón pide, aun tengo en mi retina grabada t carita y esa sonrisa que solias tener al hacerte reír, esos pequeños momentos donde te tenia conmigo donde no importaba mas nada en el mundo que nosotros dos, que no importaba mas nada que solo tu y yo al lado del otro acostados mientras nos manteníamos juntos, pienso en tu respiración recordándola cuando estabas dormida junto a mi, siempre solía ser yo quien se despertaba primero, era muy lindo ver tu carita totalmente dormida, por eso mismo me esmeraba en despertarme primero todo para quedarme mínimo 10 minutos observándote, y tal vez nunca lo supiste pero aprovechare de decírtelo, siempre te daba un beso en la frente antes de levantarme a iniciar el día, me gustaría poder ponerle fecha a estas cartas, pero he perdido la noción del tiempo, solo se que cada día que pasa es otro mas donde no te tengo a mi lado y otro mas donde espero volver a tenerte en mis brazos, te amo mas que a nada mi reina, deseo que estes bien y pido a Dios te cuide, te amo.
+</p>
+      <img src="foto3.jpg" alt="Tercer recuerdo">
+      <button class="boton" onclick="mostrarPagina(4)">Capítulo 4</button>
+    </div>
+
+    <!-- Capítulo 4 -->
+    <div id="pag4" class="pagina">
+      <h2>Capítulo 4</h2>
+      <p>Mi amada reina
+Que tal has estado? Te he estado pensando, cada día mas y mas se intencifica este sentir,  esto te lo escribo mientras una tormenta azota mi barco las olas son fuertes y llenas de furia…es un poco gracioso por que… me recuerdan a ti.. me recuerdan a las veces en que mis errores cometí, en las que  por tonto necio e imbécil,  te hice sufrir… ver tu carita empapada en lagrimas como en tu carita de enojo me hacia querer darme un puño a mi mismo mientras me lamentaba lo sucedió y el haberte herido….
+Se que fueron varias veces en las que los cometí, y creeme cariño que de ello tanto me arrepiento como también aprendí de los errores que alguna vez cometí, aprovecho esta carta para disculparme por todo ello, diciéndote que al volver a verte, tenerte en mis brazos veras una nueva versión de mi, por que por ti mejoro, por ti avanzo, por ti soy y sere mi mejor versión, por que me enloqueces y eres tu quien quiero mi reina preciosa, te amo con todo mi corazón y alma,  debo admitir que tu mirada penetrante cuando estas molesta me enloquece como cualquier otra que me brindes, eso me hace darme cuenta que cada día mas y mas me enamoro de ti, y cada actitud de ti me fascina cada vez mas, tu me vuelves cada vez mas y mas enamoradizo de ti, sin duda no me equivoque ni tampoco arrepiento de tanto conocerte como todo lo vivido junto a ti, te amo con toda mi alma, te amo con todo mi corazón 
+</p>
+      <img src="foto4.jpg" alt="Cuarto recuerdo">
+      <button class="boton" onclick="mostrarPagina(5)">Capítulo 5</button>
+    </div>
+
+    <!-- Capítulo 5 -->
+    <div id="pag5" class="pagina">
+      <h2>Capítulo 5</h2>
+      <p>Mi amada reina 
+Espero que al igual que el sin fin de cartas te lleguen, aun que es poco probable pues desde mi borda veo como a veces la paloma no es capaz de llevarlas y se les caen al basto mar, he recibido algunas tuyas, volver a ver tu letra me llena de alegría, tomo esta carta como no la ultima pero si como resumen, pues hemos reído como llorado, hemos amado hasta mas no poder, como también a veces lo nuestro tambaleo, pero no puedo estar mas feliz de que aun con todo ello me mantenga contigo amada mía, y sé que tú también, pues el viento me lo decía, te amo y adoro con todo mi ser, mi ser es todo tuyo, tuyo solamente soy, esta será mi ultima exploración, la ultima de todas pues luego de ella, llegar contigo es mi misión, ya no quiero seguir en esta vida, ni tampoco buscar otro rumbo, contigo yo conocí exactamente lo que quiero, contigo esta mi futuro, protegeré lo que es mío, te protegeré más que un tesoro, por que eres mas que plata diamante u oro, eres lo mas importante, eres lo que en mi vida mas adoro,  mi reina como también mi niña, cuando con todos muestras fuerza impenetrable conmigo mostraste tu lado mas hermoso y vulnerable es lo que pienso proteger es lo que voy a mantener siempre, por que amo, adoro todo tu ser me hiciste a totalmente a ti querer, amar ese es el sentimiento que me hiciste adquirir miro atrás y nuestra historia de amor siempre querré presumir, siempre voy a atesorar pues de lo mas bello en este mundo a ti te vine a encontrar, el mundo me permitió tener lo que la galaxia en belleza siempre va a envidiar pues lo eres mi vida, la envidia de todos y feliz soy diciendo que te tengo conmigo, aun recuerdo tu apodo para mí, aquella tarde cuando estábamos abajo tras ese árbol me cayo sobre la cara una pequeña manzana, diciendo que era igual a mí, pues aunque se pudiera ver un poco robusta por dentro era dulce y deliciosa, mirando tanto a esa pequeña fruta como a mi resalto tu bella sonrisa traviesa y en ello con tu tonito burlón “manzanita” ese será tu nuevo nombre, dijiste con una sonrisa de oreja a oreja, sin duda hemos vivido mucho juntos, y mi corazón siempre y mas lo atesora, esta será mi ultima carta pero no mi última comunicación pues con esto prometo que contigo volveré, en mis brazos una vez más te tendré, lo nuestro no será un ser felices y ya sino en esta y en otras vidas siempre te buscare y encontrare, con esta tinta al igual que mi alma firmo que contigo siempre estaré.
+
+
+Para mi amada reina: Fabiola
+De tu manzanita, juro que nos volveremos a ver en otras vidas otra vez mi amada reina
+</p>
+      <img src="fotoFinal.jpg" alt="Mensaje final">
+    </div>
+  </div>
+
+  <!-- Música de fondo -->
+  <audio id="musica" loop>
+    <source src="Those Eyes.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <script>
+    function mostrarPagina(num) {
+      const paginas = document.querySelectorAll('.pagina');
+      paginas.forEach(p => p.classList.remove('visible'));
+      document.getElementById("pag" + num).classList.add('visible');
+    }
+
+    function playMusica() {
+      const musica = document.getElementById("musica");
+      musica.play();
+    }
+  </script>
+</body>
+</html>
+
+
+
